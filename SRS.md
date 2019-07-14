@@ -27,5 +27,5 @@ USE CASES
 -	CC1: Solves, learns the path and transfers this info to other car. 
 -	CC2: Receives the data from other car and follows the given path. 
 
+
 INTERFACE REQUIREMENTS
--	
